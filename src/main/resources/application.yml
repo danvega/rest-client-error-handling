@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: rcerrors
+
+httpbin.base-url: https://httpbin.org
